@@ -1,0 +1,111 @@
+# vsim -c -mvchome /home/tools/siemens/qvip/q19.4_4 top_opt "+nowarnTSCALE" -t 1ns -do "run -all; quit" "+UVM_TESTNAME=top_test_base" "+SEQ=top_example_vseq" 
+# Start time: 11:50:26 on Jul 21,2025
+# Loading /tmp/intern3@embesysnoida-ws1.cdac.in_dpi_73065/linux_gcc-5.3.0/export_tramp.so
+# //  Questa Sim
+# //  Version 2019.4_4 linux Oct  2 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.mgc_axi4(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.addr_map_pkg(fast)
+# Loading work.rw_delay_db_pkg(fast)
+# Loading work.QUESTA_MVC(fast)
+# Loading work.mvc_pkg(fast)
+# Loading work.txn_logger_pkg(fast)
+# Loading work.slave_mem_models_pkg(fast)
+# Loading work.rw_txn_pkg(fast)
+# Loading work.rw_api_seq_pkg(fast)
+# Loading work.mgc_axi4_v1_0_pkg(fast)
+# Loading work.mgc_axi4_seq_pkg(fast)
+# Loading work.top_params_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.hdl_top(fast)
+# Loading work.mgc_axi4(fast)
+# Loading work.top_pkg(fast)
+# Loading work.hvl_top(fast)
+# Compiling /tmp/intern3@embesysnoida-ws1.cdac.in_dpi_73065/linux_gcc-5.3.0/exportwrapper.c
+# Loading /tmp/intern3@embesysnoida-ws1.cdac.in_dpi_73065/linux_gcc-5.3.0/vsim_auto_compile.so
+# Loading /home/tools/siemens/questasim/q19.4_4/questasim/uvm-1.1d/linux/uvm_dpi.so
+# Loading /home/tools/siemens/qvip/q19.4_4/questa_mvc_core/linux_gcc-5.3.0/libaxi4_IN_SystemVerilog_MTI_full.so
+# 
+# //  Questa Verification IP
+# //  Version 2019.4_4 : (axi4) 20191218 linux 10/19/2020:11:53
+# //
+# //  Copyright 2007-2019 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# 
+# ** Note: (vsim-50000) 
+# ----------------------------------------------------
+# MVC instances summary: MVCs 1, ends 4
+#     /hdl_top/axi4_master_0/axi4_if ( AXI4_ADDRESS_WIDTH = 32, AXI4_RDATA_WIDTH = 64, AXI4_WDATA_WIDTH = 64, AXI4_ID_WIDTH = 4, AXI4_USER_WIDTH = 4, AXI4_REGION_MAP_SIZE = 16 ) { master:1 slave:1 clock_source:1 reset_source:1 }
+# ----------------------------------------------------
+# 
+# run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test top_test_base...
+# UVM_INFO /home/tools/siemens/qvip/q19.4_4/questa_mvc_src/sv/mvc_base/mvc_agent.svh(283) @ 0: uvm_test_top.env.axi4_master_0 [creating ap] trans_ap
+# UVM_INFO /home/tools/siemens/qvip/q19.4_4/questa_mvc_src/sv/mvc_base/mvc_agent.svh(359) @ 0: uvm_test_top.env.axi4_master_0 [creating analysis component] uvm_test_top.env.axi4_master_0.checker
+# UVM_INFO /home/tools/siemens/qvip/q19.4_4/questa_mvc_src/sv/mvc_base/mvc_agent.svh(325) @ 0: uvm_test_top.env.axi4_master_0 [connecting analysis component] trans_ap -> uvm_test_top.env.axi4_master_0.checker
+# UVM_INFO top_test_base.svh(95) @ 0: uvm_test_top [top_test_base] Running virtual sequence 'top_example_vseq'
+# UVM_INFO /home/tools/siemens/qvip/q19.4_4/questa_mvc_src/sv/axi4/sequence_lib/stimuli/axi4/deparam/burst/incr_wr_deparam.svh(95) @ 0: uvm_test_top.env.axi4_master_0.sequencer@@axi4_incr_wr_deparam_seq [AXI4/SEQ_LIB] starting sequence: axi4_incr_wr_deparam_seq 
+# UVM_INFO /home/tools/siemens/qvip/q19.4_4/questa_mvc_src/sv/axi4/sequence_lib/stimuli/axi4/deparam/burst/incr_wr_deparam.svh(106) @ 15: uvm_test_top.env.axi4_master_0.sequencer@@axi4_incr_wr_deparam_seq [AXI4/SEQ_LIB] Finishing sequence: axi4_incr_wr_deparam_seq 
+# UVM_INFO /home/tools/siemens/qvip/q19.4_4/questa_mvc_src/sv/axi4/sequence_lib/stimuli/axi4/deparam/burst/incr_rd_deparam.svh(102) @ 15: uvm_test_top.env.axi4_master_0.sequencer@@axi4_incr_rd_deparam_seq [AXI4/SEQ_LIB] Starting sequence: axi4_incr_rd_deparam_seq 
+# UVM_INFO /home/tools/siemens/qvip/q19.4_4/questa_mvc_src/sv/axi4/sequence_lib/stimuli/axi4/deparam/burst/incr_rd_deparam.svh(112) @ 23: uvm_test_top.env.axi4_master_0.sequencer@@axi4_incr_rd_deparam_seq [AXI4/SEQ_LIB] Finishing sequence: axi4_incr_rd_deparam_seq 
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 23: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   12
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [AXI4/SEQ_LIB]     4
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [connecting analysis component]     1
+# [creating analysis component]     1
+# [creating ap]     1
+# [top_test_base]     1
+# ** Note: $finish    : /home/tools/siemens/questasim/q19.4_4/questasim/linux/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 23 ns  Iteration: 69  Instance: /hvl_top
+# End time: 11:50:32 on Jul 21,2025, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0
